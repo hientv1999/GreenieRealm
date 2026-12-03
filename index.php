@@ -211,7 +211,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
         
   <link href="vendor/bootstrap/css/bootstrap-mainpage.css" rel="stylesheet" type="text/css" />
   <link href="vendor/bootstrap/css/bootstrap-select-language.css" rel="stylesheet" type="text/css" />
-  <link href="css/flag-icon.css" rel="stylesheet" type="text/css" />
+  <!-- <link href="css/flag-icon.css" rel="stylesheet" type="text/css" /> -->
   <!-- <link href="css/boxicons/css/boxicons.min.css" rel="stylesheet"> -->
   <link rel="stylesheet" type="text/css" href="css/effect1.css" />
   <script src="vendor/bootstrap/js_preloading/modernizr.custom.js"></script>
@@ -334,7 +334,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
   <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/js/all.min.js" crossorigin="anonymous"></script> <!-- menu icon on mobile -->      
   <script src="vendor/jquery/scripts.js"></script> <!-- get curren year, highglight current tab -->
   <script src="jquery.js" type="text/javascript"></script>
-  <script src="bootstrap-2.js" type="text/javascript"></script>
+  <!-- <script src="bootstrap-2.js" type="text/javascript"></script> -->
   <script type="text/javascript">
       function googleTranslateElementInit() {
           new google.translate.TranslateElement({ pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE, autoDisplay: false }, 'google_translate_element');
